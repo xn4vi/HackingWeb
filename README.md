@@ -7,7 +7,7 @@
 [![Labs](https://img.shields.io/badge/Labs-200%2B-00d4ff?style=flat-square&logo=hackthebox&logoColor=white)](https://github.com/xn4vi/HackingWeb)
 [![Categorías](https://img.shields.io/badge/Categorías-29-00ff9d?style=flat-square)](https://github.com/xn4vi/HackingWeb)
 [![Idioma](https://img.shields.io/badge/Idioma-Español-ff3e6c?style=flat-square)](https://github.com/xn4vi/HackingWeb)
-[![Licencia](https://img.shields.io/badge/Uso-Educativo-ffb800?style=flat-square)](https://github.com/xn4vi/HackingWeb)
+[![Licencia](https://img.shields.io/badge/Licencia-CC%20BY--NC--SA%204.0-ffb800?style=flat-square)](./LICENSE)
 
 Más de 200 laboratorios de seguridad web resueltos y explicados en español.<br>
 Cada categoría incluye explicación teórica, payloads y resolución paso a paso.
@@ -111,6 +111,12 @@ Una checklist exhaustiva para pentesting web profesional que cubre todos los vec
 ## ⚠️ Aviso legal
 
 > Este repositorio es únicamente con fines **educativos**. Toda la información está orientada a entender y practicar seguridad web en entornos controlados. No uses estas técnicas en sistemas sin autorización explícita.
+
+---
+
+## 📄 Licencia
+
+[CC BY-NC-SA 4.0](./LICENSE): puedes compartir y adaptar este contenido citando la fuente, sin fines comerciales y con la misma licencia.
 
 ---
 
