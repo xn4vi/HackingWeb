@@ -12,7 +12,7 @@
 Más de 200 laboratorios de seguridad web resueltos y explicados en español.<br>
 Cada categoría incluye explicación teórica, payloads y resolución paso a paso.
 
-[📚 Ver Categorías](#-categorías) · [✅ Checklist Web](./Checklist%20Web.md) · [⭐ Dar estrella](https://github.com/xn4vi/HackingWeb/stargazers)
+[📚 Ver Categorías](#-categorías) · [✅ Checklist Web](./Checklist%20Web.md) · [⭐ Dar estrella](https://github.com/xn4vi/HackingWeb)
 
 </div>
 
