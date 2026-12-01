@@ -4,12 +4,12 @@
 
 **Guía práctica de vulnerabilidades web — todo en español**
 
-[![Labs](https://img.shields.io/badge/Labs-150%2B-00d4ff?style=flat-square&logo=hackthebox&logoColor=white)](https://github.com/xn4vi/HackingWeb)
-[![Categorías](https://img.shields.io/badge/Categorías-28-00ff9d?style=flat-square)](https://github.com/xn4vi/HackingWeb)
+[![Labs](https://img.shields.io/badge/Labs-200%2B-00d4ff?style=flat-square&logo=hackthebox&logoColor=white)](https://github.com/xn4vi/HackingWeb)
+[![Categorías](https://img.shields.io/badge/Categorías-29-00ff9d?style=flat-square)](https://github.com/xn4vi/HackingWeb)
 [![Idioma](https://img.shields.io/badge/Idioma-Español-ff3e6c?style=flat-square)](https://github.com/xn4vi/HackingWeb)
 [![Licencia](https://img.shields.io/badge/Uso-Educativo-ffb800?style=flat-square)](https://github.com/xn4vi/HackingWeb)
 
-Repositorio de soluciones y writeups para laboratorios de seguridad web.<br>
+Más de 200 laboratorios de seguridad web resueltos y explicados en español.<br>
 Cada categoría incluye explicación teórica, payloads y resolución paso a paso.
 
 [📚 Ver Categorías](#-categorías) · [✅ Checklist Web](./Checklist%20Web.md) · [⭐ Dar estrella](https://github.com/xn4vi/HackingWeb/stargazers)
@@ -49,7 +49,7 @@ Cada categoría incluye explicación teórica, payloads y resolución paso a pas
 | Categoría | Labs | Descripción |
 |-----------|:----:|-------------|
 | [🌐 SSRF](./server-side-request-forgery-ssrf/) | 4 | Básico local/interno, blind OOB y bypass de filtros blacklist |
-| [📦 Insecure Deserialization](./insecure-deserialization/) | 9 | PHP, Java, gadget chains y explotación de métodos mágicos |
+| [📦 Insecure Deserialization](./insecure-deserialization/) | 7 | PHP, Java, gadget chains y explotación de métodos mágicos |
 | [📁 File Upload Vulnerabilities](./file-upload-vulnerabilities/) | 6 | Web shell, bypass content-type, path traversal en uploads |
 | [🧠 Business Logic Vulnerabilities](./business-logic-vulnerabilities/) | 10 | Confianza en cliente, reglas rotas, máquinas de estado y dinero infinito |
 
@@ -59,7 +59,7 @@ Cada categoría incluye explicación teórica, payloads y resolución paso a pas
 
 | Categoría | Labs | Descripción |
 |-----------|:----:|-------------|
-| [☠️ HTTP Request Smuggling](./http-request-smuggling/) | 11 | CL.TE, TE.CL, TE.TE obfuscation y bypass de controles frontend |
+| [☠️ HTTP Request Smuggling](./http-request-smuggling/) | 16 | CL.TE, TE.CL, TE.TE obfuscation y bypass de controles frontend |
 | [🧪 Web Cache Poisoning](./web-cache-poisoning/) | 8 | Headers no indexados, cookies, parameter cloaking y Fat GET |
 | [🎭 Web Cache Deception](./web-cache-deception/) | 5 | Manipulación de rutas, delimitadores, normalización y CSRF |
 
@@ -116,6 +116,6 @@ Una checklist exhaustiva para pentesting web profesional que cubre todos los vec
 
 <div align="center">
 
-Hecho con 🧠 por [xn4vi](https://github.com/xn4vi) · Si te es útil, dale una ⭐
+Hecho con 🧠 por [Iván Pérez](https://github.com/xn4vi) · Si te es útil, dale una ⭐ y sígueme en [X](https://x.com/IvanPerezF_)
 
 </div>
