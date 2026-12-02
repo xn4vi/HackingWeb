@@ -318,3 +318,7 @@ Origin: x\r\nContent-Length...
 ### 🎯 Ataques dirigidos:
 
 * User-Agent específico
+
+---
+
+[🏠 Volver al índice general](../README.md#-categorías)

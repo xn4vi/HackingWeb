@@ -524,3 +524,7 @@ Strict-Transport-Security: max-age=31536000
 * Pentesting
 * Actualizar dependencias
 * Monitorizar anomalías
+
+---
+
+[🏠 Volver al índice general](../README.md#-categorías)

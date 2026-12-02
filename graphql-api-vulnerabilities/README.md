@@ -293,3 +293,7 @@ maxComplexity: 1000
 * Validar argumentos
 * Usar queries parametrizadas
 * Evitar filtrado de errores sensibles
+
+---
+
+[🏠 Volver al índice general](../README.md#-categorías)

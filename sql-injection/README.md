@@ -520,3 +520,7 @@ Por ejemplo, la siguiente SQL Injection basada en XML utiliza una secuencia de e
     <storeId>999 &#x53;ELECT * FROM information_schema.tables</storeId>
 </stockCheck>
 ```
+
+---
+
+[🏠 Volver al índice general](../README.md#-categorías)

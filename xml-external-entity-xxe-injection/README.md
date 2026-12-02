@@ -306,3 +306,7 @@ if b'<!DOCTYPE' in xml_data:
 4. Probar OOB
 5. Testear XInclude
 6. Probar entidades de parámetro
+
+---
+
+[🏠 Volver al índice general](../README.md#-categorías)

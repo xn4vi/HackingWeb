@@ -27,3 +27,7 @@ WebSockets permiten comunicación full-duplex entre cliente y servidor, pero int
 * Implementar autenticación/autorización adecuada
 * Sanear todo el contenido de los mensajes WebSocket
 * Usar `wss://` (WebSockets cifrados)
+
+---
+
+[🏠 Volver al índice general](../README.md#-categorías)

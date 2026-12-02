@@ -192,3 +192,7 @@ if request.headers.get('Host') not in ALLOWED_HOSTS:
 
 * No alojar aplicaciones internas en el mismo servidor público
 * Configurar balanceadores para aceptar solo dominios permitidos
+
+---
+
+[🏠 Volver al índice general](../README.md#-categorías)

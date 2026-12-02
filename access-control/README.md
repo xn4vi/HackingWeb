@@ -327,3 +327,7 @@ if has_permission(user, 'admin_access'):
 * ¿Puede saltarse el pago en checkout?
 * ¿Cambiar el método HTTP hace bypass?
 * ¿Funciona X-Original-URL?
+
+---
+
+[🏠 Volver al índice general](../README.md#-categorías)

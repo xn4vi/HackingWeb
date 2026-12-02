@@ -218,3 +218,7 @@ cat ${HOME:0:1}etc${HOME:0:1}passwd
 * Vulnerabilidades en Struts2
 * Fallos en ImageMagick
 * Dispositivos IoT vulnerables
+
+---
+
+[🏠 Volver al índice general](../README.md#-categorías)

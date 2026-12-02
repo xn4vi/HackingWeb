@@ -115,3 +115,7 @@ Los payloads deben evadir restricciones (por ejemplo, usando imágenes o escapes
 * Romper atributos o strings JS con comillas
 * Codificar payloads (`&lt;script&gt;`)
 * Técnicas específicas de frameworks (Angular, CSP bypass)
+
+---
+
+[🏠 Volver al índice general](../README.md#-categorías)

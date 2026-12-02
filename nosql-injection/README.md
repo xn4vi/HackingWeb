@@ -314,3 +314,7 @@ for char in charset:
 * Extracción de caracteres
 * Enumeración de campos
 * Descubrimiento de longitud
+
+---
+
+[🏠 Volver al índice general](../README.md#-categorías)

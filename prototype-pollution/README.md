@@ -374,3 +374,7 @@ Así no hereda nada de `Object.prototype`.
 ### 📌 15.4 Estructuras más seguras para “options”
 
 Usar `Map` / `Set` y APIs como `.get()` / `.has()` que operan sobre entradas propias (y evitan lecturas accidentales por herencia).
+
+---
+
+[🏠 Volver al índice general](../README.md#-categorías)

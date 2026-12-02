@@ -40,3 +40,7 @@ Las vulnerabilidades basadas en DOM ocurren cuando JavaScript del lado cliente p
 * Verificar el origen de los mensajes en handlers de `postMessage`
 * Evitar usar sinks peligrosos con input del usuario
 * Usar Content Security Policy
+
+---
+
+[🏠 Volver al índice general](../README.md#-categorías)

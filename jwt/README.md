@@ -172,3 +172,7 @@ Problema: si el servidor también acepta HS256 y reutiliza la clave pública com
 Pero si se usa como secreto HMAC, permite falsificar tokens.
 
 Si no está expuesta, puede derivarse matemáticamente usando herramientas como `rsa_sign2n`.
+
+---
+
+[🏠 Volver al índice general](../README.md#-categorías)

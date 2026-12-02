@@ -225,3 +225,7 @@ if request.headers.get('Origin') not in allowed_origins:
 ```javascript
 app.use(csrf())
 ```
+
+---
+
+[🏠 Volver al índice general](../README.md#-categorías)

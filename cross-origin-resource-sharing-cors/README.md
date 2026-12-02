@@ -196,3 +196,7 @@ re.match(r'^https://[a-z0-9-]+\.example\.com$', origin)
 
 * Un solo XSS rompe todo el sistema
 * Mejor usar lista blanca específica
+
+---
+
+[🏠 Volver al índice general](../README.md#-categorías)

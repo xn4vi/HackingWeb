@@ -399,3 +399,7 @@ X-Content-Type-Options: nosniff
 
 Set-Cookie: session=...; HttpOnly; Secure; SameSite=Strict
 ```
+
+---
+
+[🏠 Volver al índice general](../README.md#-categorías)

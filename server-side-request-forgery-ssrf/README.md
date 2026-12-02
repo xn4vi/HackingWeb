@@ -453,3 +453,7 @@ for i in {1..255}; do
   curl "http://vuln-app/fetch?url=http://192.168.0.$i:80"
 done
 ```
+
+---
+
+[🏠 Volver al índice general](../README.md#-categorías)

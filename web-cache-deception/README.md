@@ -430,3 +430,7 @@ curl -I "https://target.com/my-account${delim}fake.js"
 * Delimitadores: ; ? # %3B %3F %23
 * Extensiones: .js .css .jpg .png .gif
 * Paths: /static /assets /resources /public
+
+---
+
+[🏠 Volver al índice general](../README.md#-categorías)

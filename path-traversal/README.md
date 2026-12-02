@@ -168,3 +168,7 @@ Funciones típicas:
 * **CVE-2021-41773**: Apache → Path Traversal + RCE
 * **CVE-2018-1000861**: Jenkins plugin vulnerable
 * CMS como WordPress o Joomla (especialmente plugins)
+
+---
+
+[🏠 Volver al índice general](../README.md#-categorías)

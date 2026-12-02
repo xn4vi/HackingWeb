@@ -169,3 +169,7 @@ X-Forwarded-Host
 
 * Detectar usuarios válidos
 * Identificar diferencias
+
+---
+
+[🏠 Volver al índice general](../README.md#-categorías)

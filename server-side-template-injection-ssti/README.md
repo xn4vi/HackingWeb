@@ -236,3 +236,7 @@ render_template_string("Hello " + user_input)
 * [PayloadAllTheThings (SSTI)](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Server%20Side%20Template%20Injection) — colección de payloads
 * [HackTricks (SSTI)](https://hacktricks.wiki/en/pentesting-web/ssti-server-side-template-injection/index.html) — metodología y explotación
 * Documentación del motor — revisar funciones peligrosas
+
+---
+
+[🏠 Volver al índice general](../README.md#-categorías)

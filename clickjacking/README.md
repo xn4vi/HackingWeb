@@ -28,3 +28,7 @@ Clickjacking (UI redressing) engaña a los usuarios para que hagan clic en algo 
 * `Content-Security-Policy: frame-ancestors 'none'`
 * JavaScript de frame-busting (puede ser bypassed)
 * Cookies SameSite
+
+---
+
+[🏠 Volver al índice general](../README.md#-categorías)

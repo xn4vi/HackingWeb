@@ -2883,3 +2883,7 @@ p_p_id=58&p_p_lifecycle=0&p_p_state=maximized&p_p_mode=view&saveLastPath=false&_
 - [ ]  XSS almacenado (Cross-Site Scripting)
 - [ ]  XSS basado en DOM (Cross-Site Scripting)
 - [ ]  XSS reflejado (Cross-Site Scripting)
+
+---
+
+[🏠 Volver al índice](./README.md#-categorías)

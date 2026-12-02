@@ -160,3 +160,7 @@ OIDC extiende OAuth con autenticación estandarizada:
 * Requerir autenticación para `/registration`
 * Validar todas las URLs (`logo_uri`, `jwks_uri`)
 * Bloquear acceso a red interna desde el servidor
+
+---
+
+[🏠 Volver al índice general](../README.md#-categorías)

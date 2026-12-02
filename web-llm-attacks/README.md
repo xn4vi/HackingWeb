@@ -227,3 +227,7 @@ document.forms[1]
 | Payload directo                                    | Payload indirecto (reviews, emails, etc.)         |
 | Un solo vector                                     | Múltiples vectores                                |
 | Comportamiento determinista                        | No determinista                                   |
+
+---
+
+[🏠 Volver al índice general](../README.md#-categorías)

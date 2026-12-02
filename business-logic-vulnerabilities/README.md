@@ -258,3 +258,7 @@ Ataque: ir directo a `/confirm`.
 * E-commerce: overflow en carrito
 * Apps bancarias: race conditions
 * Apps de transporte: abuso de referidos
+
+---
+
+[🏠 Volver al índice general](../README.md#-categorías)

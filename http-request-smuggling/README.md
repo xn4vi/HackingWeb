@@ -382,3 +382,7 @@ fetch(url, {method:'POST', body:'smuggled request', mode:'cors'})
 
 * Asegurar que consumen correctamente el body
 * No asumir que no recibirán POST requests
+
+---
+
+[🏠 Volver al índice general](../README.md#-categorías)

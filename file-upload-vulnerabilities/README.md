@@ -288,3 +288,7 @@ cat image.png > shell.php
 * Burp Intruder
 * Scripts Python
 * fuxploider
+
+---
+
+[🏠 Volver al índice general](../README.md#-categorías)

@@ -330,3 +330,7 @@ asyncio + aiohttp
 * Comparación de tiempos
 * Logs
 * Estado de la aplicación
+
+---
+
+[🏠 Volver al índice general](../README.md#-categorías)
